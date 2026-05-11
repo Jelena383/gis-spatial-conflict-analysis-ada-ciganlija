@@ -127,9 +127,7 @@ The highest conflict intensity areas were associated with locations where:
 - ecologically sensitive zones,
 - recreational accessibility,
 - tourism infrastructure,
-- and concentrated anthropogenic activities
-
-spatially overlapped.
+- and concentrated anthropogenic activities spatially overlapped.
 
 The results demonstrated the importance of integrating environmental protection and recreational management within unified GIS based territorial planning frameworks.
 
@@ -139,9 +137,7 @@ The analysis also confirmed the methodological value of combining:
 - MCDA,
 - AHP,
 - spatial overlay analysis,
-- and conflict modeling
-
-within protected area management studies.
+- and conflict modeling within protected area management studies.
 
 # Software and Methods
 
